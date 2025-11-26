@@ -1,0 +1,70 @@
+.default_layout {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 300rem;
+  padding: 10px;
+}
+
+.default_layout .navbar {
+  width: 100%;
+  font-size: 24px;
+  font-weight: bold;
+  padding: 0 0.2rem;
+  margin-bottom: 20px;
+  background-color: var(--color-secondary);
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+/* Navbar Header */
+.default_layout .navbar_header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.default_layout .navbar_header .navbar_header-title {
+  font-size: 0.8rem;
+  font-weight: bold;
+  margin: 0;
+  padding: 0;
+}
+
+.default_layout .navbar_header .navbar_header-icon {
+  width: 2rem;
+}
+
+.default_layout .navbar_header .navbar_header-section {
+  display: flex;
+  align-items: center;
+}
+
+.navbar_header-icon-dot {
+  height: 6px;
+  width: 6px;
+  background-color: var(--color-foreground);
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 8px;
+}
+
+.navbar_header-icon-action {
+  height: 12px;
+  width: 12px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 8px;
+}
+
+.navbar_header-icon-action.close {
+  background-color: #ff5f56;
+}
+
+.navbar_header-icon-action.minimize {
+  background-color: #ffbd2e;
+}
+
+.navbar_header-icon-action.maximize {
+  background-color: #27c93f;
+}
